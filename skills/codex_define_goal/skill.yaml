@@ -1,0 +1,5 @@
+name: "codex_define_goal"
+title: "Codex Define Goal"
+description: "Turn a fuzzy intention into a concrete measurable goal with success evidence and bounded scope before starting work. Use when the user sets or refines a goal. 中文触发：定目标、目标拆解、涨粉搞钱副业规划、成功标准。 Codex技能 OpenAI技能。"
+category: "Codex Skills and Goals"
+include_in_prompt: false

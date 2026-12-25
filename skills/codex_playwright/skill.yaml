@@ -1,0 +1,5 @@
+name: "codex_playwright"
+title: "Codex Playwright Browser Automation"
+description: "Automate a real browser from the terminal with Playwright for navigation, forms, snapshots, screenshots and UI debugging. Use for local web app testing and scripted browser checks. 中文触发：浏览器自动化、网页测试、表单自动化、界面截图调试。 Codex技能 OpenAI技能。"
+category: "Codex Development and Automation"
+include_in_prompt: false

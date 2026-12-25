@@ -1,0 +1,5 @@
+name: "codex_hatch_pet"
+title: "Codex Hatch Pet"
+description: "Turn character art or a reference image into an animated pet spritesheet atlas with QA contact sheets and packaging. Use when the user wants an animated desktop pet or sprite pet. 中文触发：电子宠物、会动的宠物、角色精灵图、桌面宠物。 Codex技能 OpenAI技能。"
+category: "Codex Creative and Games"
+include_in_prompt: false

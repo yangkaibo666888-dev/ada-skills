@@ -1,0 +1,5 @@
+name: "codex_gh_address_comments"
+title: "Codex GitHub Address Comments"
+description: "Address review and issue comments on the open GitHub pull request for the current branch using gh CLI. Use when handling PR review comments. 中文触发：处理PR评论、回复代码审查、GitHub评论。 Codex技能 OpenAI技能。"
+category: "Codex Development"
+include_in_prompt: false

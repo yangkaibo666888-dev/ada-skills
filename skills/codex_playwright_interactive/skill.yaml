@@ -1,0 +1,5 @@
+name: "codex_playwright_interactive"
+title: "Codex Playwright Interactive"
+description: "Persistent browser and Electron interaction for fast iterative UI debugging with live inspection. Use when debugging a web or Electron interface interactively. 中文触发：交互式调试网页、Electron调试、实时看页面。 Codex技能 OpenAI技能。"
+category: "Codex Development"
+include_in_prompt: false

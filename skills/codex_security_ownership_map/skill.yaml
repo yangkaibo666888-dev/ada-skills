@@ -1,0 +1,5 @@
+name: "codex_security_ownership_map"
+title: "Codex Security Ownership Map"
+description: "Analyze git history for security ownership topology, bus factor and sensitive-code ownership, exporting CSV or JSON. Use when the user explicitly wants security ownership analysis. 中文触发：代码所有权分析、bus factor、安全热点。 Codex技能 OpenAI技能。"
+category: "Codex Security"
+include_in_prompt: false

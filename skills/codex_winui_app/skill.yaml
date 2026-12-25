@@ -1,0 +1,5 @@
+name: "codex_winui_app"
+title: "Codex WinUI App"
+description: "Bootstrap, develop and design WinUI 3 desktop apps with C# and Windows App SDK, XAML controls, navigation and packaging. Use when building a Windows desktop app. 中文触发：WinUI、Windows桌面应用、C#桌面程序。 Codex技能 OpenAI技能。"
+category: "Codex Development"
+include_in_prompt: false

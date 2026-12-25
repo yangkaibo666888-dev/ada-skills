@@ -1,0 +1,5 @@
+name: "codex_security_best_practices"
+title: "Codex Security Best Practices"
+description: "Review code against language and framework specific security best practices for Python, JavaScript, TypeScript and Go, and suggest fixes. Use only when the user asks for a security review or secure coding help. 中文触发：代码安全审查、安全规范、漏洞检查修复。 Codex技能 OpenAI技能。"
+category: "Codex Security"
+include_in_prompt: false

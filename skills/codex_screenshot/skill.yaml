@@ -1,0 +1,5 @@
+name: "codex_screenshot"
+title: "Codex Screenshot"
+description: "Capture desktop, window or region screenshots and inspect interfaces for visual defects. Use when an OS level capture is needed or to check UI rendering. 中文触发：截屏、截图、窗口截图、区域截图、查界面问题。 Codex技能 OpenAI技能。"
+category: "Codex Development and Automation"
+include_in_prompt: false

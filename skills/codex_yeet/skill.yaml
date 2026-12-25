@@ -1,0 +1,5 @@
+name: "codex_yeet"
+title: "Codex Yeet PR Flow"
+description: "Stage, commit, push and open a GitHub pull request in one flow using gh CLI. Use only when the user explicitly asks for that full flow. 中文触发：提交推送开PR、yeet、一键提PR。 Codex技能 OpenAI技能。"
+category: "Codex Development"
+include_in_prompt: false

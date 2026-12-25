@@ -1,0 +1,5 @@
+name: "codex_game_studio"
+title: "Codex Game Studio"
+description: "Plan and build a playable browser game end to end, choosing 2D Phaser or 3D Three.js stacks, assets and playtesting. Use when the user wants a web game made. 中文触发：做网页游戏、游戏开发、2D游戏、3D游戏、试玩测试。 Codex技能 OpenAI技能。"
+category: "Codex Creative and Games"
+include_in_prompt: false

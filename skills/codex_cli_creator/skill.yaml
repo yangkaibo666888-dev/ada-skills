@@ -1,0 +1,5 @@
+name: "codex_cli_creator"
+title: "Codex CLI Creator"
+description: "Build a composable command line tool from API docs, OpenAPI specs, curl examples or local scripts, with stable JSON output and auth handling. Use when creating a CLI. 中文触发：做命令行工具、CLI工具、把API做成命令。 Codex技能 OpenAI技能。"
+category: "Codex Development"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: "codex_aspnet_core"
+title: "Codex ASP.NET Core"
+description: "Build, review, refactor or architect ASP.NET Core apps including Blazor, Razor Pages, MVC, Minimal APIs, SignalR and gRPC. Use when working in .NET web development. 中文触发：ASP.NET开发、Blazor、.NET网页、SignalR。 Codex技能 OpenAI技能。"
+category: "Codex Development"
+include_in_prompt: false

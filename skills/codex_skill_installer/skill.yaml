@@ -1,0 +1,5 @@
+name: "codex_skill_installer"
+title: "Codex Skill Installer"
+description: "List and install Codex skills from curated catalogs or GitHub repo paths. Use when installing a Codex skill by name or URL. 中文触发：安装Codex技能、技能安装器、装curated技能。 Codex技能 OpenAI技能。"
+category: "Codex Skills Meta"
+include_in_prompt: false

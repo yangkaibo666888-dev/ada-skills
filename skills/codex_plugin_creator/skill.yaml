@@ -1,0 +1,5 @@
+name: "codex_plugin_creator"
+title: "Codex Plugin Creator"
+description: "Create and scaffold Codex plugin directories with plugin.json, optional folders and marketplace entries. Use when building a Codex plugin. 中文触发：创建Codex插件、插件脚手架、plugin.json。 Codex技能 OpenAI技能。"
+category: "Codex Skills Meta"
+include_in_prompt: false

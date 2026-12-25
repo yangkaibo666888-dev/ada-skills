@@ -1,0 +1,5 @@
+name: "codex_migrate_to_codex"
+title: "Codex Migrate To Codex"
+description: "Migrate instruction files, skills, agents and MCP config into Codex project and global files. Use when moving a setup into Codex format. 中文触发：迁移到Codex、转成Codex配置、导入Codex。 Codex技能 OpenAI技能。"
+category: "Codex Development"
+include_in_prompt: false

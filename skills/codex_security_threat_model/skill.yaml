@@ -1,0 +1,5 @@
+name: "codex_security_threat_model"
+title: "Codex Security Threat Model"
+description: "Build a repository grounded threat model covering trust boundaries, assets, attacker capabilities, abuse paths and mitigations. Use only when the user asks for threat modeling. 中文触发：威胁建模、攻击面排查、风险排查、安全建模。 Codex技能 OpenAI技能。"
+category: "Codex Security"
+include_in_prompt: false

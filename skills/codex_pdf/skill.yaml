@@ -1,0 +1,5 @@
+name: "codex_pdf"
+title: "Codex Pdf"
+description: "Read, create and review PDF files where rendering and layout matter, using visual page checks and Python PDF tools. Use when working with PDFs on the Codex side. 中文触发：Codex处理PDF、PDF渲染检查、生成PDF。 Codex技能 OpenAI技能。"
+category: "Codex Media Documents"
+include_in_prompt: false

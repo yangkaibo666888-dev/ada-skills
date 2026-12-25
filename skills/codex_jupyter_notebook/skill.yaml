@@ -1,0 +1,5 @@
+name: "codex_jupyter_notebook"
+title: "Codex Jupyter Notebook"
+description: "Create clean reproducible Jupyter notebooks for experiments and tutorials, with analysis, charts and written conclusions. Use when the user wants data analysis in notebook form. 中文触发：数据分析、图表分析、实验记录、教学笔记。 Codex技能 OpenAI技能。"
+category: "Codex Development and Automation"
+include_in_prompt: false

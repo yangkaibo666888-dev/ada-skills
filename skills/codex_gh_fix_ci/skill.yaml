@@ -1,0 +1,5 @@
+name: "codex_gh_fix_ci"
+title: "Codex GitHub Fix CI"
+description: "Debug and fix failing GitHub Actions PR checks by inspecting logs, summarizing failure and drafting a fix plan. Use when CI checks fail. 中文触发：修CI、GitHub Actions失败、检查不通过。 Codex技能 OpenAI技能。"
+category: "Codex Development"
+include_in_prompt: false

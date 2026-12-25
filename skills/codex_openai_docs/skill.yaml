@@ -1,0 +1,5 @@
+name: "codex_openai_docs"
+title: "Codex OpenAI Docs"
+description: "Answer OpenAI product and API questions from official documentation with citations, including model selection and migration guidance. Use when the user asks how to build with OpenAI. 中文触发：OpenAI官方文档、API用法、模型选型、升级迁移。 Codex技能 OpenAI技能。"
+category: "Codex Official Docs"
+include_in_prompt: false

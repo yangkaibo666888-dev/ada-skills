@@ -1,0 +1,5 @@
+name: "codex_skill_creator"
+title: "Codex Skill Creator"
+description: "Create or update a reusable agent skill with a clear trigger description, lean instructions and bundled scripts or references. Use when the user asks to make, install or improve a skill. 中文触发：新建技能、安装技能、改进技能、造技能。 Codex技能 OpenAI技能。"
+category: "Codex Skills and Goals"
+include_in_prompt: false
