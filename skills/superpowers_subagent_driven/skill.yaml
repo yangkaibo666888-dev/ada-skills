@@ -1,0 +1,5 @@
+name: "superpowers_subagent_driven"
+title: "Superpowers Subagent Driven Development"
+description: "Execute plan tasks with fresh subagents per task plus spec compliance and code quality review passes. Use for larger builds that benefit from parallel delegated work. 中文触发：子agent开发、派活开发、多agent协作开发。 Claude技能。"
+category: "Superpowers Execution"
+include_in_prompt: false

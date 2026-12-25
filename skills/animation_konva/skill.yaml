@@ -1,0 +1,5 @@
+name: "animation_konva"
+title: "Konva Canvas Interaction"
+description: "Build interactive Canvas 2D editors and graphics with Konva, including drag, transform, layers and export. Use for drawing boards, image editors, diagrams and canvas games UI. 中文触发：画布编辑器、拖拽缩放、标注工具、座位图。"
+category: "Animation - Canvas 2D"
+include_in_prompt: false

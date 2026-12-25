@@ -1,0 +1,5 @@
+name: "superpowers_dispatching_parallel"
+title: "Superpowers Dispatching Parallel Agents"
+description: "Dispatch parallel agents for two or more independent tasks without shared state or sequential dependencies. Use when independent work can run at once. 中文触发：并行派活、同时做几件事、平行任务分发。 Claude技能。"
+category: "Superpowers Execution"
+include_in_prompt: false

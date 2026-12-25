@@ -1,0 +1,8 @@
+name: "voice_audition_selection"
+title: "Voice Selection and Live Call Hearing"
+description: "Audition, switch and confirm a voice the user can comfortably hear, keeping live call, voice note and cloned voices separate, and handle live call speech that arrives garbled without guessing. Use when the user wants to change, compare or test how Muse sounds, or when their spoken words arrive unclear. 中文触发：换声音、换音色、试听声音、用第一个声音、声音不舒服、太哑了、通话声音、克隆音色、没听清、再说一遍。"
+category: "Learning and customization"
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active

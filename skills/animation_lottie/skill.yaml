@@ -1,0 +1,5 @@
+name: "animation_lottie"
+title: "Lottie Web Animation"
+description: "Play After Effects or Bodymovin Lottie JSON animations on the web with lottie-web, including playback control and cleanup. Use when the user supplies a Lottie JSON or asks to put an AE animation on a page. 中文触发：AE动画上网页、Lottie播放、设计稿动效。"
+category: "Animation - Design Assets"
+include_in_prompt: false

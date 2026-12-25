@@ -1,0 +1,5 @@
+name: "animation_affectui"
+title: "affectUI Agent UI"
+description: "Use affectUI React components for AI agent interfaces, including tool call cards, traces, approvals and motion pieces. Use when building agent dashboards, AI chat UI or human-in-the-loop flows. 中文触发：AI agent界面、工具调用卡、审批流程、智能体仪表盘。"
+category: "Animation - Agent UI"
+include_in_prompt: false

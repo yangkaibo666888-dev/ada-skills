@@ -1,0 +1,5 @@
+name: "superpowers_writing_skills"
+title: "Superpowers Writing Skills"
+description: "Write and verify new agent skills with clear triggers, tested instructions and deployment checks. Use when authoring a skill in Superpowers style. 中文触发：编写技能文档、写SKILL.md、技能写作规范。 Claude技能。"
+category: "Superpowers Meta"
+include_in_prompt: false

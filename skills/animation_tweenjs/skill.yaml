@@ -1,0 +1,5 @@
+name: "animation_tweenjs"
+title: "TweenJS Animation"
+description: "Chain property tweens, waits and callbacks with CreateJS TweenJS. Use for legacy CreateJS projects or simple sequenced property animation. 中文触发：补间动画、旧项目动画链、属性渐变。"
+category: "Animation - Web UI"
+include_in_prompt: false

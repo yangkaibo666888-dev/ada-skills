@@ -1,0 +1,5 @@
+name: "harness2_agent_harness"
+title: "Harness2 Recursive Agent Harnessing"
+description: "Run and explain Google Research Harness2, the recursive agent harnessing framework, including its local demo and benchmark setup requirements. Use when the user mentions harness2 or wants agent harness self-improvement experiments. 中文触发：递归优化agent、技能库自检、harness改进实验。"
+category: "Agent Frameworks"
+include_in_prompt: false

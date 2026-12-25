@@ -1,0 +1,5 @@
+name: "superpowers_writing_plans"
+title: "Superpowers Writing Plans"
+description: "Turn an approved spec into bite-sized implementation tasks with exact files, steps and verification for each. Use when a multi-step build needs a plan first. 中文触发：写实施计划、拆任务计划、执行计划书、任务拆解。 Claude技能。"
+category: "Superpowers Planning"
+include_in_prompt: false

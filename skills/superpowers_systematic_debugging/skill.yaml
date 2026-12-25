@@ -1,0 +1,5 @@
+name: "superpowers_systematic_debugging"
+title: "Superpowers Systematic Debugging"
+description: "Debug bugs and test failures through root cause investigation, reproduction, hypothesis testing and verified fixes. Use when something is broken and cause is unclear. 中文触发：系统调试、查bug根因、排错、定位故障。 Claude技能。"
+category: "Superpowers Quality"
+include_in_prompt: false

@@ -1,0 +1,28 @@
+name: template_video_character_swap
+title: Template Video Character Swap
+description: Swap only the character in a reference video while keeping its actions, camera, timing, props and scenes intact, or hand over platform ready prompts when the native tool cannot do the swap.
+category: Creation
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - runtime-child:83c61c88-9ce0-5bf7-b47e-0fc6f31718cd
+  - runtime-child:80d7925f-c0d6-5946-96f1-4b58badbeefb
+  - runtime-child:b997dcb6-f2ff-597b-9a8d-719e38d91bf1
+  - runtime-child:5b93f770-860c-5503-b80b-c3845a64655b
+  - runtime-child:dfab35ca-38be-594d-90ce-bab29806592f
+  - runtime-child:f3973d4f-e7b3-52dc-abc7-2f7960b873a2
+  - message:3f0528fd-7d5f-458a-b8f9-609404cc4ca6
+  - message:f1b723e0-fba8-4bb2-a277-4195cb5ecf99
+  - message:82e1f88d-e44a-4b38-9572-17e6807c7cfe
+  - message:assistant-msg-5acc2207-10b2-4b23-8080-f254d008e313
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In template video character swap tasks during the window, at most one native generation attempt happens before the limit is stated and platform-ready prompts are offered when a frame exact swap is not possible, and no delivered clip adds or changes a scene, prop, action or background the user did not ask to change.
+    window_days: 30
+  needs_review: false
+  rationale: Six media.generate_video tool calls failed in the window, and the conversation shows repeated drifted generations before the user corrected the work with a character only instruction. Scene images 2, 3 and 4 were missing, yet generation proceeded with invented scenes, and the native tool limit was stated only after several attempts, while the later ready to paste Kling and Dreamina prompts were the workaround that actually matched the request. Skill search found no skill for template video character swap, only transcribe_recordings, music_discovery and translation. The deterministic repeated handoff suppression candidates are idle re-derivations rather than a skill gap, and transcribe_recordings already covers resuming interrupted transcription, so no proposal is made for those.
+  review_after: 2026-12-31T04:09:18.360082+00:00
+  reviewed_at: 2026-12-01T04:09:18.360082+00:00
+  run_id: sirun_1fbedbf6678b43fab9c948400e3bb0c9

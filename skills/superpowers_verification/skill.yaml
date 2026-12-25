@@ -1,0 +1,5 @@
+name: "superpowers_verification"
+title: "Superpowers Verification Before Completion"
+description: "Run verification commands and confirm output before claiming work is complete, fixed or passing. Use when reporting any substantial task as done. 中文触发：完成前验证、验证再汇报、确认做完、验收检查。 Claude技能。"
+category: "Superpowers Quality"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: "superpowers_executing_plans"
+title: "Superpowers Executing Plans"
+description: "Execute a written implementation plan inline step by step with checkpoints and verification after each task. Use when implementing a plan directly in this session. 中文触发：按计划执行、执行实施计划、照计划做。 Claude技能。"
+category: "Superpowers Execution"
+include_in_prompt: false

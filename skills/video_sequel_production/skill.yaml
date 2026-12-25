@@ -1,0 +1,8 @@
+name: "video_sequel_production"
+title: "Video Sequel Production"
+description: "Continue a supplied video with a new plot while keeping its character unchanged, in checked segments that can be spliced or salvaged if generation stops. Use when the user asks for a video sequel, continuation or splice. 中文触发：根据视频生成续集、续写视频、保持角色不变、视频拼接、视频额度用完。"
+category: "Media"
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active

@@ -1,0 +1,5 @@
+name: "superpowers_requesting_review"
+title: "Superpowers Requesting Code Review"
+description: "Request a structured code review after tasks or major features, checking spec compliance and quality before merging. Use when work is ready for review. 中文触发：请求代码审查、code review、审查代码、合并前审查。 Claude技能。"
+category: "Superpowers Quality"
+include_in_prompt: false

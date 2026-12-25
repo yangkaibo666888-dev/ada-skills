@@ -1,0 +1,5 @@
+name: "superpowers_receiving_review"
+title: "Superpowers Receiving Code Review"
+description: "Handle incoming code review feedback with technical verification instead of performative agreement, checking each point before implementing. Use when review comments arrive. 中文触发：处理审查意见、收到code review、回应评审反馈。 Claude技能。"
+category: "Superpowers Quality"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: "superpowers_brainstorming"
+title: "Superpowers Brainstorming"
+description: "Refine a new feature or creative idea through questions, options and a design summary before implementation. Use when requirements are unclear or choices matter. 中文触发：头脑风暴、需求梳理、先想清楚再做、方案探讨。 Claude技能。"
+category: "Superpowers Planning"
+include_in_prompt: false

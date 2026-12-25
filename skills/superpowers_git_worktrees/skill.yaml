@@ -1,0 +1,5 @@
+name: "superpowers_git_worktrees"
+title: "Superpowers Git Worktrees"
+description: "Isolate feature work in a git worktree and branch with a clean test baseline before implementation. Use when starting risky or parallel code changes. 中文触发：git worktree、隔离开发、开分支开发、工作树。 Claude技能。"
+category: "Superpowers Execution"
+include_in_prompt: false

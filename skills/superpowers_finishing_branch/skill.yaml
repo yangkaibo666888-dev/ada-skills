@@ -1,0 +1,5 @@
+name: "superpowers_finishing_branch"
+title: "Superpowers Finishing Branch"
+description: "Decide how to integrate completed work after tests pass, covering merge, pull request, cleanup and handoff options. Use when a development branch is done. 中文触发：收尾分支、合并分支、提PR、开发完成收尾。 Claude技能。"
+category: "Superpowers Execution"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: "superpowers_diagnosing"
+title: "Superpowers Diagnosing Sessions"
+description: "Diagnose why an agent session went wrong, including repeated work, ignored plans, missed skill triggers or excessive cost. Use when reviewing a failed workflow. 中文触发：复盘agent、为什么做砸了、会话诊断、流程复盘。 Claude技能。"
+category: "Superpowers Meta"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: "animation_motion_canvas"
+title: "Motion Canvas Animation"
+description: "Make programmed vector animations and explainers with Motion Canvas generator scenes. Use for animated diagrams, algorithm explainers and narrated vector videos. 中文触发：矢量讲解动画、算法演示、程序化动画视频。"
+category: "Animation - Programmatic Video"
+include_in_prompt: false

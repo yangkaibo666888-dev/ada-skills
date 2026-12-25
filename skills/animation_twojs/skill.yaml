@@ -1,0 +1,5 @@
+name: "animation_twojs"
+title: "Two.js 2D Animation"
+description: "Draw and animate 2D vector scenes with Two.js across SVG, Canvas and WebGL renderers. Use for animated illustrations, generative graphics and lightweight 2D scenes. 中文触发：代码画2D场景、动态插画、粒子动画、生成艺术。"
+category: "Animation - Canvas 2D"
+include_in_prompt: false

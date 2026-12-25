@@ -1,0 +1,5 @@
+name: "animation_animejs"
+title: "Anime.js Animation"
+description: "Create lightweight DOM, CSS, SVG and object animations and timelines with Anime.js. Use for staggered entrances, SVG line drawing and framework-free web motion. 中文触发：轻量网页动效、错峰入场、SVG描边动画。"
+category: "Animation - Web UI"
+include_in_prompt: false

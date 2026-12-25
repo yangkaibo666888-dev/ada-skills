@@ -1,0 +1,5 @@
+name: "animation_remotion"
+title: "Remotion Code Video"
+description: "Create and render videos from React code with Remotion, using the official Remotion agent skills kept locally. Use for MVs, promo videos, lyric videos, data videos and batch-rendered clips. 中文触发：代码生成视频、歌词视频、像素MV、宣传短片、批量模板视频。"
+category: "Animation - Programmatic Video"
+include_in_prompt: false

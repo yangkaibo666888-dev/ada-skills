@@ -1,0 +1,5 @@
+name: "animation_manim"
+title: "Manim Math Animation"
+description: "Render mathematical and technical explainer animations with Manim Community in Python. Use for formula derivations, geometry, graphs and science explainers. 中文触发：数学动画、公式推导、几何变换、函数图像、科学讲解。"
+category: "Animation - Programmatic Video"
+include_in_prompt: false

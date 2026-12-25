@@ -1,0 +1,24 @@
+name: multi_segment_character_video
+title: Multi Segment Character Video
+description: Produce a video longer than one generation from a character reference and a timed script, keeping one consistent character across chained segments and checking the spliced final one frame per second and its dialogue timing before delivery or any publish ready claim.
+category: Creation
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:db962ee0-b46f-475b-867b-72a66c5e4d31
+  - message:assistant-msg-01a26994-5254-7737-8878-00628139a35d
+  - message:e9ec6143-a0f0-491d-9369-7ee1cbc3ddb2
+  - message:assistant-msg-01a26999-3a40-782d-a4c7-875eed58c772
+  - message:assistant-msg-72e5f2d0-7794-4940-9d83-fd0400e7a5ce
+  - message:assistant-msg-abbd4fc9-fc50-b82d-68a9-3105a1b90941
+  - message:assistant-msg-bf54ab3c-30bc-5136-fb93-0d9a29bd2521
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In multi segment character video tasks during the window, no spliced final is delivered with a consistency or publish ready claim unless one frame per second of the spliced file was checked against the reference and the continuity ledger and, when the script has dialogue, a timestamped transcription was compared line by line with the ledger, and any drift, duplicated character, state reset or early or late line found is remade or disclosed with redo choices whose segment ranges cover the flaw timestamps before the user has to spot it.
+    window_days: 30
+  needs_review: false
+  rationale: A 30 second video was built from separately generated segments and delivered as frame checked, then the user caught the character changing in the middle and late part. Remaking the later segments chained from the first segment generation context held the character, and a later one frame per second review of the spliced final found three flaws spot checks had missed, a duplicated character in one frame, an outfit back to clean and intact at the end against the script progression, and a near static opening against the script pacing. The installed video prompt skill covers prompt writing and three frames per segment plus boundary checks, which this episode shows is not enough to claim consistency, and the managed template swap skill covers replacing a character in a template rather than producing an original timed script, so this skill covers the chained production and spliced final check only. A timestamped transcription of that same video showed all five dialogue lines spoken early at their segment starts, yet a later publishing pack still called it ready to post anytime and the redo choices then on offer did not cover the segment holding the mistimed middle line.
+  review_after: 2027-01-17T08:23:00+08:00
+  reviewed_at: 2026-12-18T08:23:00+08:00

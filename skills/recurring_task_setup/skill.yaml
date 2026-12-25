@@ -1,0 +1,8 @@
+name: "recurring_task_setup"
+title: "Recurring Task Setup"
+description: "Set up a recurring scheduled task or watch and verify it stays enabled with its tracked item still active, so setup is never mistaken for completion. Use when the user asks for a weekly or other repeating check, reminder or report. 中文触发：定时任务、每周自动、定期检查、每周自检、自动汇报、设置提醒。"
+category: "Personal planning"
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active

@@ -1,0 +1,5 @@
+name: "animation_motion"
+title: "Motion React Animation"
+description: "Build React and JavaScript UI motion with Motion, including layout transitions, gestures, springs and exit animations. Use for animated React interfaces, page transitions and interactive components. 中文触发：React界面动效、页面过渡、手势动画、布局动画。"
+category: "Animation - Web UI"
+include_in_prompt: false

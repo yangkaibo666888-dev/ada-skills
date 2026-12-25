@@ -1,0 +1,5 @@
+name: "superpowers_tdd"
+title: "Superpowers Test Driven Development"
+description: "Implement features and bugfixes test-first with red green refactor cycles and minimal code to pass. Use when building testable code logic. 中文触发：测试驱动、TDD、先写测试、红绿重构。 Claude技能。"
+category: "Superpowers Quality"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: "self_improvement_loop"
+title: "Self Improvement Loop"
+description: "Run Sunny's Harness2-style self-improvement loop over the local skill library and framework, with propose probe compose and reflection. Use when the user asks for self-check, framework optimization or skill library improvement. 中文触发：自我改进、优化自己的框架、技能库自检、自我优化、框架升级。"
+category: "Agent Frameworks"
+include_in_prompt: false

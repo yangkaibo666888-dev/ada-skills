@@ -1,0 +1,5 @@
+name: "skill_source_router"
+title: "Skill Source Router Claude Vs Codex"
+description: "Route skill selection by source wording: Claude or Superpowers prompts use claude and superpowers skills only, Codex or OpenAI prompts use codex skills only, unspecified prompts choose best fit. Use when the user names a skill source. 中文触发：用Claude的技能、用Codex的技能、用OpenAI的技能、区分技能来源、按提示词选技能。"
+category: "Skill Routing"
+include_in_prompt: false

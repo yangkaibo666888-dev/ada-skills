@@ -1,0 +1,8 @@
+name: "music_video_production"
+title: "Music Video Production"
+description: "Produce a styled music video from a named song or supplied audio, with scenes matched to the song structure or lyrics and earlier versions kept intact. Use when the user wants an MV made from a song. 中文触发：做MV、像素风MV、按歌词做视频、音乐视频制作。"
+category: "Media"
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
