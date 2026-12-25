@@ -1,0 +1,5 @@
+name: "claude_brand_guidelines"
+title: "Claude Brand Guidelines"
+description: "Apply Anthropic official brand colors and typography to artifacts that should carry Anthropic look and feel. Use only when Anthropic branding is explicitly wanted. 中文触发：Anthropic品牌色、品牌规范、官方配色字体。 Claude技能。"
+category: "Claude Creative Design"
+include_in_prompt: false

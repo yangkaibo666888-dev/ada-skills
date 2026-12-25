@@ -1,0 +1,5 @@
+name: "claude_xlsx"
+title: "Claude Xlsx Spreadsheets"
+description: "Open, clean, fix, chart or create spreadsheet files in xlsx, xlsm, csv or tsv form with formulas and formatting. Use when a spreadsheet is primary input or output. 中文触发：Excel表格、xlsx、电子表格、清洗数据表。 Claude技能。"
+category: "Claude Documents"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: "claude_web_artifacts_builder"
+title: "Claude Web Artifacts Builder"
+description: "Build elaborate multi-component HTML web artifacts with React, Tailwind and shadcn ui, state management and routing. Use for complex interactive web apps. 中文触发：复杂网页应用、React交互页面、多组件网页、web artifact。 Claude技能。"
+category: "Claude Development"
+include_in_prompt: false

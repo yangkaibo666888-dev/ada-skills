@@ -1,0 +1,5 @@
+name: "claude_theme_factory"
+title: "Claude Theme Factory"
+description: "Style slides, docs, reports or landing pages with one of ten preset color and font themes, or generate a new theme on the fly. Use when an artifact needs a coherent theme. 中文触发：主题配色、换主题、配色方案、字体搭配。 Claude技能。"
+category: "Claude Creative Design"
+include_in_prompt: false

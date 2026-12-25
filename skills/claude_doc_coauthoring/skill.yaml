@@ -1,0 +1,5 @@
+name: "claude_doc_coauthoring"
+title: "Claude Doc Coauthoring"
+description: "Co-author proposals, technical specs, decision docs and structured documentation through context gathering, iterative drafting and reader testing. Use when writing a substantial document together. 中文触发：一起写文档、写方案、写技术规格、决策文档。 Claude技能。"
+category: "Claude Documents"
+include_in_prompt: false

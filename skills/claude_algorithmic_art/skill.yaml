@@ -1,0 +1,5 @@
+name: "claude_algorithmic_art"
+title: "Claude Algorithmic Art"
+description: "Create original generative art with p5.js, seeded randomness, flow fields and particle systems with interactive parameters. Use when code-driven artwork is requested. 中文触发：生成艺术、算法艺术、粒子效果、流场艺术、p5.js。 Claude技能。"
+category: "Claude Creative Design"
+include_in_prompt: false

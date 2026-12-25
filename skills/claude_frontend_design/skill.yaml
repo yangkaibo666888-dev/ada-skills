@@ -1,0 +1,5 @@
+name: "claude_frontend_design"
+title: "Claude Frontend Design"
+description: "Give distinctive visual direction for new or reshaped web UI, covering aesthetic stance, typography, color and layout choices that avoid templated defaults. Use when building or redesigning an interface. 中文触发：前端设计、网页界面设计、UI美化、界面改版。 Claude技能。"
+category: "Claude Creative Design"
+include_in_prompt: false

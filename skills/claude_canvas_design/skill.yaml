@@ -1,0 +1,5 @@
+name: "claude_canvas_design"
+title: "Claude Canvas Design"
+description: "Design original posters and static visual art as png or pdf using an explicit design philosophy, layout and typography. Use when a poster or static artwork is requested. 中文触发：海报设计、静态视觉、做海报、艺术海报。 Claude技能。"
+category: "Claude Creative Design"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: "claude_discernment_nudge"
+title: "Claude Discernment Nudge"
+description: "After substantive advice or drafts the user may act on, add a few specific questions to check facts, assumptions and missing context. Use for consequential decisions, not casual chat. 中文触发：帮我核查、检查假设、重大决定复核、辨别提醒。 Claude技能。"
+category: "Claude Enterprise Communication"
+include_in_prompt: false

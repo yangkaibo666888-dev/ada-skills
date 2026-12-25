@@ -1,0 +1,5 @@
+name: "claude_slack_gif_creator"
+title: "Claude Slack Gif Creator"
+description: "Create animated GIFs optimized for Slack size and dimension constraints, with validation of frames and file size. Use when a Slack-ready GIF is requested. 中文触发：Slack表情包、动图GIF、做GIF、表情动图。 Claude技能。"
+category: "Claude Creative Design"
+include_in_prompt: false

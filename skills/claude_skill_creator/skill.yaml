@@ -1,0 +1,5 @@
+name: "claude_skill_creator"
+title: "Claude Skill Creator Evals"
+description: "Create or improve skills with eval runs, benchmarking, variance analysis and description trigger optimization. Use when measuring skill quality, beyond basic creation. 中文触发：技能评测、技能优化、触发词优化、skill eval。 Claude技能。"
+category: "Claude Skills Meta"
+include_in_prompt: false

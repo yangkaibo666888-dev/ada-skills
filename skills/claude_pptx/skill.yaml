@@ -1,0 +1,5 @@
+name: "claude_pptx"
+title: "Claude Pptx Slides"
+description: "Create, read, edit or restyle PowerPoint .pptx decks, templates, layouts, speaker notes and comments. Use when slides are the deliverable. 中文触发：PPT、幻灯片、演示文稿、做汇报 slides。 Claude技能。"
+category: "Claude Documents"
+include_in_prompt: false

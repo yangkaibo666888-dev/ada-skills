@@ -1,0 +1,5 @@
+name: "claude_academy_guide"
+title: "Claude Academy Guide"
+description: "Recommend matching Claude Academy courses, tutorials and use cases when learning how to use Claude products. Use only when the user asks how to learn Claude features. 中文触发：Claude教程、怎么学Claude、Claude Academy、学习Claude。 Claude技能。"
+category: "Claude Enterprise Communication"
+include_in_prompt: false

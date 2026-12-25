@@ -1,0 +1,5 @@
+name: "claude_code_architecture"
+title: "Claude Code Architecture Lessons"
+description: "Architecture lessons from studying liuup/claude-code-analysis: unified query kernel, layered file-based memory, tool permissions as backbone, skills discovery, context compaction with state re-injection, and three-tier multi-agent. Use when designing or improving an agent framework, or explaining how Claude Code is structured. 中文触发：Claude Code架构、Claude框架、agent框架设计、统一执行内核、分层记忆、上下文压缩、多agent架构。 Claude技能。"
+category: "Claude Architecture Study"
+include_in_prompt: false

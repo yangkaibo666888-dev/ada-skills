@@ -1,0 +1,5 @@
+name: "claude_webapp_testing"
+title: "Claude Webapp Testing"
+description: "Test local web applications with Playwright, verifying frontend behavior, debugging UI, capturing screenshots and reading browser logs. Use when checking a local web app. 中文触发：网页测试、前端测试、Playwright测页面、检查网页功能。 Claude技能。"
+category: "Claude Development"
+include_in_prompt: false

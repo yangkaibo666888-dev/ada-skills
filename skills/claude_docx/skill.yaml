@@ -1,0 +1,5 @@
+name: "claude_docx"
+title: "Claude Docx Documents"
+description: "Create, read, edit or convert Word .docx and .dotx files with headings, tables of contents, tracked changes and comments. Use when the deliverable is a Word document. 中文触发：Word文档、docx文件、改Word、报告模板。 Claude技能。"
+category: "Claude Documents"
+include_in_prompt: false

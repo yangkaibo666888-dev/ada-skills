@@ -1,0 +1,5 @@
+name: "claude_pdf"
+title: "Claude Pdf Documents"
+description: "Read, extract, merge, split, rotate, watermark, fill forms or OCR PDF files, and create new PDFs. Use when a .pdf is input or output. 中文触发：PDF文件、提取PDF、合并PDF、填PDF表单。 Claude技能。"
+category: "Claude Documents"
+include_in_prompt: false
